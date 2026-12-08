@@ -1,0 +1,311 @@
+{
+ "ads": [
+  {
+   "id": "q_916_en",
+   "hook": "q",
+   "format": "916",
+   "lang": "en",
+   "kb": 1263
+  },
+  {
+   "id": "q_916_fr",
+   "hook": "q",
+   "format": "916",
+   "lang": "fr",
+   "kb": 1259
+  },
+  {
+   "id": "q_916_es",
+   "hook": "q",
+   "format": "916",
+   "lang": "es",
+   "kb": 1263
+  },
+  {
+   "id": "q_916_de",
+   "hook": "q",
+   "format": "916",
+   "lang": "de",
+   "kb": 1267
+  },
+  {
+   "id": "q_45_en",
+   "hook": "q",
+   "format": "45",
+   "lang": "en",
+   "kb": 754
+  },
+  {
+   "id": "q_45_fr",
+   "hook": "q",
+   "format": "45",
+   "lang": "fr",
+   "kb": 765
+  },
+  {
+   "id": "q_45_es",
+   "hook": "q",
+   "format": "45",
+   "lang": "es",
+   "kb": 764
+  },
+  {
+   "id": "q_45_de",
+   "hook": "q",
+   "format": "45",
+   "lang": "de",
+   "kb": 760
+  },
+  {
+   "id": "q_11_en",
+   "hook": "q",
+   "format": "11",
+   "lang": "en",
+   "kb": 600
+  },
+  {
+   "id": "q_11_fr",
+   "hook": "q",
+   "format": "11",
+   "lang": "fr",
+   "kb": 605
+  },
+  {
+   "id": "q_11_es",
+   "hook": "q",
+   "format": "11",
+   "lang": "es",
+   "kb": 608
+  },
+  {
+   "id": "q_11_de",
+   "hook": "q",
+   "format": "11",
+   "lang": "de",
+   "kb": 607
+  },
+  {
+   "id": "zoom_916_en",
+   "hook": "zoom",
+   "format": "916",
+   "lang": "en",
+   "kb": 1735
+  },
+  {
+   "id": "zoom_916_fr",
+   "hook": "zoom",
+   "format": "916",
+   "lang": "fr",
+   "kb": 1754
+  },
+  {
+   "id": "zoom_916_es",
+   "hook": "zoom",
+   "format": "916",
+   "lang": "es",
+   "kb": 1757
+  },
+  {
+   "id": "zoom_916_de",
+   "hook": "zoom",
+   "format": "916",
+   "lang": "de",
+   "kb": 1749
+  },
+  {
+   "id": "zoom_45_en",
+   "hook": "zoom",
+   "format": "45",
+   "lang": "en",
+   "kb": 1146
+  },
+  {
+   "id": "zoom_45_fr",
+   "hook": "zoom",
+   "format": "45",
+   "lang": "fr",
+   "kb": 1156
+  },
+  {
+   "id": "zoom_45_es",
+   "hook": "zoom",
+   "format": "45",
+   "lang": "es",
+   "kb": 1159
+  },
+  {
+   "id": "zoom_45_de",
+   "hook": "zoom",
+   "format": "45",
+   "lang": "de",
+   "kb": 1159
+  },
+  {
+   "id": "zoom_11_en",
+   "hook": "zoom",
+   "format": "11",
+   "lang": "en",
+   "kb": 899
+  },
+  {
+   "id": "zoom_11_fr",
+   "hook": "zoom",
+   "format": "11",
+   "lang": "fr",
+   "kb": 908
+  },
+  {
+   "id": "zoom_11_es",
+   "hook": "zoom",
+   "format": "11",
+   "lang": "es",
+   "kb": 911
+  },
+  {
+   "id": "zoom_11_de",
+   "hook": "zoom",
+   "format": "11",
+   "lang": "de",
+   "kb": 914
+  },
+  {
+   "id": "fast_916_en",
+   "hook": "fast",
+   "format": "916",
+   "lang": "en",
+   "kb": 1435
+  },
+  {
+   "id": "fast_916_fr",
+   "hook": "fast",
+   "format": "916",
+   "lang": "fr",
+   "kb": 1442
+  },
+  {
+   "id": "fast_916_es",
+   "hook": "fast",
+   "format": "916",
+   "lang": "es",
+   "kb": 1437
+  },
+  {
+   "id": "fast_916_de",
+   "hook": "fast",
+   "format": "916",
+   "lang": "de",
+   "kb": 1442
+  },
+  {
+   "id": "fast_45_en",
+   "hook": "fast",
+   "format": "45",
+   "lang": "en",
+   "kb": 856
+  },
+  {
+   "id": "fast_45_fr",
+   "hook": "fast",
+   "format": "45",
+   "lang": "fr",
+   "kb": 863
+  },
+  {
+   "id": "fast_45_es",
+   "hook": "fast",
+   "format": "45",
+   "lang": "es",
+   "kb": 859
+  },
+  {
+   "id": "fast_45_de",
+   "hook": "fast",
+   "format": "45",
+   "lang": "de",
+   "kb": 862
+  },
+  {
+   "id": "fast_11_en",
+   "hook": "fast",
+   "format": "11",
+   "lang": "en",
+   "kb": 677
+  },
+  {
+   "id": "fast_11_fr",
+   "hook": "fast",
+   "format": "11",
+   "lang": "fr",
+   "kb": 684
+  },
+  {
+   "id": "fast_11_es",
+   "hook": "fast",
+   "format": "11",
+   "lang": "es",
+   "kb": 677
+  },
+  {
+   "id": "fast_11_de",
+   "hook": "fast",
+   "format": "11",
+   "lang": "de",
+   "kb": 684
+  }
+ ],
+ "seconds": 318,
+ "hooks": {
+  "q": "Question",
+  "zoom": "Zoom on the belt",
+  "fast": "3x speed-run"
+ },
+ "formats": [
+  "916",
+  "45",
+  "11"
+ ],
+ "langs": [
+  "en",
+  "fr",
+  "es",
+  "de"
+ ],
+ "copy": {
+  "q": {
+   "en": "Can you sort\nthem all?",
+   "fr": "Tu peux\ntout trier ?",
+   "es": "¿Puedes\nordenarlas todas?",
+   "de": "Kannst du\nalle sortieren?"
+  },
+  "zoom": {
+   "en": "Oddly\nsatisfying.",
+   "fr": "Étrangement\nsatisfaisant.",
+   "es": "Extrañamente\nsatisfactorio.",
+   "de": "Seltsam\nbefriedigend."
+  },
+  "fast": {
+   "en": "Clear\nthe belt!",
+   "fr": "Vide\nle tapis !",
+   "es": "¡Vacía\nla cinta!",
+   "de": "Leere\ndas Band!"
+  },
+  "body": {
+   "en": "Tap a box. Watch it fill.",
+   "fr": "Touche une boîte. Elle se remplit.",
+   "es": "Toca una caja. Mira cómo se llena.",
+   "de": "Tippe auf eine Box. Sie füllt sich."
+  },
+  "cta": {
+   "en": "Play free",
+   "fr": "Joue gratuitement",
+   "es": "Juega gratis",
+   "de": "Kostenlos spielen"
+  },
+  "stars": {
+   "en": "4.6",
+   "fr": "4,6",
+   "es": "4,6",
+   "de": "4,6"
+  }
+ }
+}
